@@ -1,7 +1,6 @@
 {
   "board_message_ids": [
-    "1576309685839990875",
-    "1576309689493495991"
+    "1576508043502424218"
   ],
   "products": {
     "341589": {
@@ -78,12 +77,10 @@
       "promo": null,
       "release": "2026-11-06",
       "sku": "383496",
-      "status": "collect_only",
+      "status": "unavailable",
       "title": "Pokemon - TCG - Mega Evolution Delta Reign Elite Trainer Box",
       "url": "https://www.ebgames.com.au/product/toys-and-collectibles/383496-pokemon-tcg-mega-evolution-delta-reign-elite-trainer-box",
-      "where": [
-        "Click & Collect"
-      ]
+      "where": []
     },
     "383497": {
       "category": "Pokémon",
